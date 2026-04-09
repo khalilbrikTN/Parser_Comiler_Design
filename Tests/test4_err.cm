@@ -1,0 +1,7 @@
+/* Test 4 (ERROR): Missing program name after 'Program' keyword
+   Expected error: line 3, found '{', expected identifier */
+
+Program {
+    int x;
+    x = 5
+}

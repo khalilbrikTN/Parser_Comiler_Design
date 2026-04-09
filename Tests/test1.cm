@@ -1,0 +1,12 @@
+/* Test 1: Basic valid C- program
+   Covers: int/float declarations, simple assignments, arithmetic expressions */
+
+Program test1 {
+    int x;
+    int y;
+    float z;
+    x = 5;
+    y = x + 3;
+    z = 3.14;
+    x = x * 2 + y - 1
+}

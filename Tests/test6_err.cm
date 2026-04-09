@@ -1,0 +1,9 @@
+/* Test 6 (ERROR): Missing closing ')' in while condition
+   Expected error: line 5, found '{', expected ')' */
+
+Program test6 {
+    int x;
+    while (x < 10 {
+        x = x + 1
+    }
+}

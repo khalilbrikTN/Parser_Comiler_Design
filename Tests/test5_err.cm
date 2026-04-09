@@ -1,0 +1,7 @@
+/* Test 5 (ERROR): Missing '=' in assignment statement
+   Expected error: line 5, found '5', expected '=' */
+
+Program test5 {
+    int x;
+    x 5
+}
